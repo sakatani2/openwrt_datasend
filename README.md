@@ -1,0 +1,2 @@
+# openwrt_datasend
+火災感知器側のOpenWRT側のファームウェア
